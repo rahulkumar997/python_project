@@ -1,0 +1,1 @@
+print(Colour[things])
